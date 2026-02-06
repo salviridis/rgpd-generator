@@ -1,0 +1,66 @@
+services:
+
+  php-apache:
+    container_name: php-apache
+    restart: 'unless-stopped'
+    env_file: .env
+    build:
+      context: .
+      dockerfile: ./php/Dockerfile
+      network: "host"
+      args:
+        - PHP_VERSION
+        - HOST_UID
+        - HOST_GID
+    ports:
+      - "${HTTP_HOST_PORT}:80"
+    networks:
+      - default-ntw
+    volumes:
+      - ./app:/var/www/html
+      - ./outputs:/var/www/html/outputs
+
+  pgsql:
+    container_name: postgresql
+    restart: 'unless-stopped'
+    build:
+      context: .
+      dockerfile: ./postgresql/Dockerfile
+      network: "host"
+      args:
+        - DB_VERSION
+    ports:
+      - "${DB_HOST_PORT}:5432"
+    networks:
+      - default-ntw
+    volumes:
+      - ./app/resources/${DB_DATABASE}.sql:/docker-entrypoint-initdb.d/database.sql
+    environment:
+      - POSTGRES_DB=${DB_DATABASE}
+      - POSTGRES_USER=${DB_USER}
+      - POSTGRES_PASSWORD=${DB_PASSWORD}
+      - DB_SCHEMA=${DB_SCHEMA}
+
+  mysql:
+    container_name: mysql
+    restart: 'unless-stopped'
+    build:
+      context: .
+      dockerfile: ./mysql/Dockerfile
+      network: "host"
+      args:
+        - DB_VERSION
+    ports:
+      - "${DB_HOST_PORT}:3306"
+    networks:
+      - default-ntw
+    volumes:
+      - ./app/resources/${DB_DATABASE}.sql:/docker-entrypoint-initdb.d/database.sql
+    environment:
+      - MYSQL_ROOT_PASSWORD=${DB_PASSWORD}
+      - MYSQL_DATABASE=${DB_DATABASE}
+      - MYSQL_USER=${DB_USER}
+      - MYSQL_PASSWORD=${DB_PASSWORD}
+
+networks:
+  default-ntw:

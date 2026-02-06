@@ -1,0 +1,314 @@
+{
+  "category": "Catégorie",
+  "description": "Description",
+  "duration": "Durée",
+  "error": "Erreur",
+  "legal_base": "Base légale",
+  "legends_title": "Légendes du Registre RGPD",
+  "registry_title": "Registre de traitement applicatif",
+  "recipient": "Destinataire",
+  "security": "Sécurité",
+  "title": "Intitulé",
+  "value": "Valeur",
+  "worksheet_legends_title": "Légendes",
+  "worksheet_registry_title": "Registre",
+  "categories": {
+    "title": "Catégories",
+    "error": "Veuillez sélectionner une catégorie dans la liste.",
+    "select": "Sélectionnez une catégorie.",
+    "list": [
+      {
+        "title": "Données personnelles",
+        "description": "Informations permettant d'identifier directement ou indirectement une personne physique (nom, prénom, email, téléphone, adresse, etc.)"
+      },
+      {
+        "title": "Données sensibles",
+        "description": "Données révélant l'origine raciale ou ethnique, les opinions politiques, les convictions religieuses, l'appartenance syndicale, les données génétiques, biométriques, de santé ou relatives à la vie sexuelle (Art. 9 RGPD)"
+      },
+      {
+        "title": "Données techniques",
+        "description": "Informations liées à l'utilisation des systèmes d'information : adresse IP, logs de connexion, identifiants d'appareils, cookies, user-agent"
+      },
+      {
+        "title": "Données contractuelles",
+        "description": "Informations relatives à la relation commerciale : contrats, commandes, historique d'achats, conditions tarifaires, correspondances"
+      },
+      {
+        "title": "Données financières",
+        "description": "Informations relatives aux transactions et moyens de paiement : coordonnées bancaires, factures, historique de paiements, informations fiscales"
+      },
+      {
+        "title": "Données d'organisation",
+        "description": "Informations relatives aux personnes morales : raison sociale, SIRET/SIREN, adresse du siège, forme juridique. Non soumises au RGPD sauf si elles permettent d'identifier une personne physique"
+      },
+      {
+        "title": "Métadonnées",
+        "description": "Données contextuelles associées à d'autres informations : horodatage, auteur d'une modification, source de collecte, historique des traitements"
+      }
+    ]
+  },
+  "columns_title": {
+    "key": "Clé",
+    "technical_name": "Nom technique",
+    "label": "Intitulé",
+    "legal_base": "Base légale",
+    "categories": "Catégories",
+    "usage": "Usage",
+    "recipients": "Destinataire(s)",
+    "retention": "Rétention",
+    "security": "Sécurité",
+    "risk": "Risque",
+    "commentary_resp": "Commentaire du responsable de traitement",
+    "commentary_dpo": "Commentaire du DPO"
+  },
+  "durations": {
+    "title": "Durée",
+    "error": "Veuillez sélectionner une durée dans la liste.",
+    "select": "Sélectionnez une durée.",
+    "list": [
+      {
+        "title": "Durée du contrat",
+        "description": "Conservation pendant toute la durée de la relation contractuelle, puis suppression ou archivage à l'issue du contrat"
+      },
+      {
+        "title": "Durée du contrat + 5 ans",
+        "description": "Conservation pendant la relation contractuelle puis 5 ans après sa fin (prescription civile de droit commun)"
+      },
+      {
+        "title": "Durée de vie de la donnée liée",
+        "description": "Conservation pendant toute la durée de vie de la donnée à laquelle elle est ratachée."
+      },
+      {
+        "title": "13 mois roulants",
+        "description": "Conservation glissante sur 13 mois, principalement utilisée pour les cookies et traceurs (recommandation CNIL)"
+      },
+      {
+        "title": "3 ans après le dernier contact",
+        "description": "Conservation des données prospects pendant 3 ans à compter du dernier contact actif (recommandation CNIL)"
+      },
+      {
+        "title": "5 ans",
+        "description": "Délai de prescription civile de droit commun applicable aux obligations contractuelles"
+      },
+      {
+        "title": "6 ans",
+        "description": "Conservation des documents fiscaux et pièces justificatives comptables (obligation légale)"
+      },
+      {
+        "title": "10 ans",
+        "description": "Conservation des documents comptables et pièces justificatives (Art. L123-22 du Code de commerce)"
+      },
+      {
+        "title": "1 an",
+        "description": "Conservation des logs de connexion et données de trafic (obligation légale pour les FAI et hébergeurs)"
+      },
+      {
+        "title": "Jusqu'au retrait du consentement",
+        "description": "Conservation tant que la personne concernée n'a pas retiré son consentement au traitement"
+      },
+      {
+        "title": "À l'initiative du responsable de traitement",
+        "description": "Conservation jusqu'à instruction de suppression par le responsable de traitement. En tant que sous-traitant, la durée est définie par le client conformément à l'Art. 28 RGPD"
+      },
+      {
+        "title": "À l'initiative du sous traitant",
+        "description": "Conservation jusqu'à instruction de suppression du sous traitant."
+      },
+      {
+        "title": "Illimité",
+        "description": "Conservation sans limite de durée, réservée aux cas justifiés par une obligation légale ou un intérêt légitime documenté"
+      }
+    ]
+  },
+  "legal_bases": {
+    "title": "Bases juridiques",
+    "error": "Veuillez sélectionner une base juridique dans la liste.",
+    "select": "Sélectionnez une base juridique.",
+    "list": [
+      {
+        "title": "Consentement (Art. 6.1.a)",
+        "description": "La personne concernée a donné son consentement explicite pour le traitement de ses données pour une ou plusieurs finalités spécifiques."
+      },
+      {
+        "title": "Exécution d'un contrat (Art. 6.1.b)",
+        "description": "Le traitement est nécessaire à l'exécution d'un contrat auquel la personne concernée est partie, ou à l'exécution de mesures précontractuelles prises à sa demande."
+      },
+      {
+        "title": "Obligation légale (Art. 6.1.c)",
+        "description": "Le traitement est nécessaire au respect d'une obligation légale à laquelle le responsable du traitement est soumis (ex: obligations comptables, fiscales, sociales)."
+      },
+      {
+        "title": "Intérêts légitimes (Art. 6.1.f)",
+        "description": "Le traitement est nécessaire aux fins des intérêts légitimes poursuivis par le responsable du traitement, à condition que ne prévalent pas les intérêts ou les libertés et droits fondamentaux de la personne concernée."
+      }
+    ]
+  },
+  "properties": {
+    "header": {
+      "fontSize": 18,
+      "fontColor": "FFFFFF",
+      "fillColor": "2E5090"
+    },
+    "header1": {
+      "fontSize": 12,
+      "fontColor": "FFFFFF",
+      "fillColor": "4472C4"
+    },
+    "header2": {
+      "fontSize": 11,
+      "fontColor": "FFFFFF",
+      "fillColor": "2E5090"
+    }
+  },
+  "recipients": {
+    "title": "Destinataire(s)",
+    "error": "Veuillez sélectionner un destinataire dans la liste.",
+    "select": "Sélectionnez un destinataire.",
+    "list": [
+      {
+        "title": "Responsable de traitement (RT)",
+        "description": "Le client qui détermine les finalités et moyens du traitement ainsi que les salariés/prestataires autorisé."
+      },
+      {
+        "title": "Sous-traitant (ST)",
+        "description": "Prestataire traitant les données pour le compte du responsable de traitement ainsi que les salariés/prestataires qu'il a désigné."
+      },
+      {
+        "title": "Prestataires de paiement (PP)",
+        "description": "Services de traitement des transactions financières (Banques...)"
+      },
+      {
+        "title": "Personne concernée (PC)",
+        "description": "Individu dont les données sont traitées"
+      },
+      {
+        "title": "Autorités publiques (AP)",
+        "description": "Organismes pouvant exiger l'accès aux données dans le cadre légal (CNIL; Administration fiscale; Justice)"
+      },
+      {
+        "title": "Partenaires contractuels (PC)",
+        "description": "Tiers liés par contrat avec le RT ou ST nécessitant un accès limité aux données"
+      },
+      {
+        "title": "RT + ST",
+        "description": "Responsable de traitement et sous-traitant uniquement"
+      },
+      {
+        "title": "RT + ST + PC",
+        "description": "Responsable de traitement, sous-traitant et personne concernée"
+      },
+      {
+        "title": "RT + ST + PP",
+        "description": "Responsable de traitement, sous-traitant et prestataire de paiement"
+      },
+      {
+        "title": "Chaîne complète",
+        "description": "RT, ST, PC, PP, AP, PC"
+      }
+    ]
+  },
+  "risks_levels": {
+    "title": "Niveaux de risque",
+    "properties": {
+      "0": {
+        "value": 0,
+        "title": "Aucun risque",
+        "description": "Données non sensibles sans impact",
+        "color": "C6E0B4"
+      },
+      "1": {
+        "value": 1,
+        "title": "Risque minimal",
+        "description": "Faible probabilité d'impact",
+        "color": "92D050"
+      },
+      "2": {
+        "value": 2,
+        "title": "Risque modéré",
+        "description": "Impact limité en cas de fuite",
+        "color": "548235"
+      },
+      "3": {
+        "value": 3,
+        "title": "Risque élevé",
+        "description": "Données personnelles sensibles. Permet une identification par recoupement en cas de fuite.",
+        "color": "FFFF00"
+      },
+      "4": {
+        "value": 4,
+        "title": "Risque critique",
+        "description": "Données très sensibles. Permet une identification directe en cas de fuite.",
+        "color": "FFC000"
+      },
+      "5": {
+        "value": 5,
+        "title": "Risque maximum",
+        "description": "Données hautement critiques (santé, financier, etc.)",
+        "color": "FF0000"
+      }
+    }
+  },
+  "securities": {
+    "title": "Sécurité",
+    "error": "Veuillez sélectionner une sécurité dans la liste.",
+    "select": "Sélectionnez une sécurité.",
+    "list": [
+      {
+        "title": "Chiffrement au niveau colonne",
+        "description": "Données chiffrées individuellement en base (Column Level Encryption). Protection maximale : les données restent illisibles même en cas d'accès direct à la BDD"
+      },
+      {
+        "title": "Chiffrement au repos (TDE)",
+        "description": "Chiffrement transparent de la base de données au niveau du stockage (Transparent Data Encryption). Protège contre l'accès physique aux fichiers"
+      },
+      {
+        "title": "Chiffrement en transit",
+        "description": "Données chiffrées lors des échanges entre l'application et la base de données (TLS/SSL)"
+      },
+      {
+        "title": "Chiffrement complet",
+        "description": "Chiffrement au niveau colonne, au repos (TDE) et en transit."
+      },
+      {
+        "title": "Chiffrement complet; Contrôle d'accès complet; Anonymisation",
+        "description": "Chiffrement complet, conrtôle d'accès complet et anonymisation."
+      },
+      {
+        "title": "Chiffrement complet; Contrôle d'accès complet; Anonymisation; Journalisation",
+        "description": "Chiffrement complet, conrtôle d'accès complet, anonymisation et journalisation."
+      },
+      {
+        "title": "Hachage irréversible",
+        "description": "Transformation cryptographique à sens unique (bcrypt, Argon2). Utilisé pour les mots de passe et données ne nécessitant pas de lecture en clair"
+      },
+      {
+        "title": "Pseudonymisation",
+        "description": "Remplacement des identifiants directs par des alias. Les données restent exploitables sans permettre l'identification directe"
+      },
+      {
+        "title": "Anonymisation",
+        "description": "Suppression irréversible du caractère identifiant des données. Les données anonymisées ne sont plus soumises au RGPD"
+      },
+      {
+        "title": "Contrôle d'accès applicatif",
+        "description": "Accès aux données restreint par l'application selon les rôles et habilitations des utilisateurs (RBAC)"
+      },
+      {
+        "title": "Contrôle d'accès base de données",
+        "description": "Permissions définies au niveau du SGBD limitant l'accès aux tables, vues ou colonnes selon les comptes techniques"
+      },
+      {
+        "title": "Contrôle d'accès complet",
+        "description": "Contrôle d'accès applicatif et contrôle d'accès base de données"
+      },
+      {
+        "title": "Journalisation des accès",
+        "description": "Traçabilité des lectures et modifications des données sensibles à des fins d'audit"
+      },
+      {
+        "title": "Aucune mesure spécifique",
+        "description": "Données stockées en clair, protégées uniquement par les mesures de sécurité générales de l'infrastructure"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "connection_attempt_to": "Tentative de connexion à",
+  "database": "Base de données",
+  "db_server_version": "Version du serveur de base de données:",
+  "db_server_connection": "Connexion à la base de données établie",
+  "db_tables_extracted": "Extraction de la structure des tables",
+  "download_registry": "Télécharger le registre",
+  "engine": "Moteur",
+  "error": "Erreur",
+  "error_details": "Détails de l'erreur",
+  "generation_success": "Le fichier Excel a été généré avec succès",
+  "generation_error": "Le fichier Excel n'a pas pu être généré.",
+  "main_title": "Générateur de Registre RGPD",
+  "powered_by": "Développé par ",
+  "regenerate": "Régénérer",
+  "server": "Serveur",
+  "sub_title": "Génération automatique du registre de traitement applicatif",
+  "success": "Succès",
+  "xlsx_generation": "Génération du fichier Excel avec formatage",
+  "xlsx_validation": "Application des styles et validations"
+}

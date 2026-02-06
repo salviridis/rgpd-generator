@@ -1,0 +1,21 @@
+{
+  "connection_attempt_to": "Connection attempt to",
+  "database": "Database",
+  "db_server_version": "Database server version:",
+  "db_server_connection": "Database connection established",
+  "db_tables_extracted": "Extracting tables structure",
+  "download_registry": "Download registry",
+  "engine": "Engine",
+  "error": "Error",
+  "error_details": "Error details",
+  "generation_success": "Excel file generated successfully",
+  "generation_error": "Error generating Excel file",
+  "main_title": "GDPR Registry Generator",
+  "powered_by": "Powered by ",
+  "regenerate": "Regenerate",
+  "server": "Server",
+  "sub_title": "Automatic generation of processing activity registry",
+  "success": "Success",
+  "xlsx_generation": "Generating Excel file with formatting",
+  "xlsx_validation": "Applying styles and validations"
+}
