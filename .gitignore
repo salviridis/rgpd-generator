@@ -1,0 +1,19 @@
+## MacOS files
+.DS_Store
+
+## Ide files
+.idea/
+
+## vscode files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+
+.env
+vendor
+*.sql
+*.xlsx
+app/assets/descriptions.json
